@@ -1,4 +1,4 @@
-o# Python DevOps Application
+Python DevOps Application
 
 ## Project Overview
 A simple Python application that performs a basic health check and verifies its functionality using automated testing.
